@@ -1,6 +1,6 @@
 # **👋 Hey there!**  
 
-## **📢 About Me**  
+# **📢 About Me**  
 I'm a **passionate Computer Engineering undergraduate** with a love for **problem-solving, software development, and technology**. I enjoy building **efficient, scalable, and innovative solutions** while constantly learning new skills! 🚀  
 
 💡 **Interests:**  
@@ -11,9 +11,8 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 💻 **Currently Learning:**  
   ✔️ Working on **Problem Solving Skills**  
   ✔️ Exploring **AI & Machine Learning**  
-  ✔️ Working on **full-stack web apps**  
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrewachraf02) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:andrewachraf02@gmail.com) 
 
 # 💻 Tech Stack:
@@ -26,9 +25,9 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 ## Version Control:
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 
-## **🚀 Top Projects**  
+# **🚀 Top Projects**  
 
-### 📌 **DripMeUp Clothing Store** 👕🛒
+## 📌 **DripMeUp Clothing Store** 👕🛒
 - **Tech Stack:**
   - *Backend:* Java, Spring Boot & Spring JPA 
   - *Frontend:* React
@@ -36,7 +35,7 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 - **Description:** DripMeUp is an online **e-commerce platform for a clothing store**, developed by students of Alexandria University (Computer and Systems Engineering Department) as part of the Software Engineering course (CSE 322) that DripMeUp allows customers to browse and order products, while admins manage inventory and order processing.
 - [Project Repository](https://github.com/MohamedAbdo37/DripMeUp)
 
-### 📌 **Rakeni-Shokran Parking Management System** 🚘🅿️
+## 📌 **Rakeni-Shokran Parking Management System** 🚘🅿️
 - **Tech Stack:**
   - *Backend:* Java, Spring Boot & Spring JDBC
   - *Frontend:* React & TypeScript
@@ -44,14 +43,14 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 - **Description:** •	Rakeni-Shokran is a smart parking reservation system simulating IoT functionality to optimize urban parking logistics.
 - [Project Repository](https://github.com/Rakeni-Shokran)
 
-### 📌 **Connect-4s-v2.0** 🤖  
+## 📌 **Connect-4s-v2.0** 🤖  
 - **Tech Stack:**
   - Python 
   - HTML
 - **Description:** Created an **AI-Powered Connect-4s solver agent** that provides various strategies for making moves in a Connect-4 game. It includes methods for random move selection, Minimax, Alpha-Beta Pruning, and ExpectiMinimax algorithms. The solver interacts with the Board class to evaluate and make moves.
 - [Project Repository](https://github.com/Armaritto/Connect-4s-v2.0)
 
-### 📌 **BerryMail** 📩  
+## 📌 **BerryMail** 📩  
 - **Tech Stack:**
   - *Backend:* Java & Spring Boot
   - *Frontend:* VueJS
@@ -74,5 +73,3 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 ---
 
 🔗 **Check out my GitHub repositories:** [GitHub Profile](https://github.com/AndrewAchraf)  
-
-🚀 Thanks for visiting! Let's connect and build something amazing together! 😊✨  

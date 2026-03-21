@@ -15,6 +15,8 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 # 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrewachraf02) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:andrewachraf02@gmail.com) 
 
+---
+
 # 💻 Tech Stack:
 ## Languages:
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
@@ -25,37 +27,25 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 ## Version Control:
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 
-# **🚀 Top Projects**  
+---
 
-## 📌 **DripMeUp Clothing Store** 👕🛒
-- **Tech Stack:**
-  - *Backend:* Java, Spring Boot & Spring JPA 
-  - *Frontend:* React
-  - *Database:* MySQL
-- **Description:** DripMeUp is an online **e-commerce platform for a clothing store**, developed by students of Alexandria University (Computer and Systems Engineering Department) as part of the Software Engineering course (CSE 322) that DripMeUp allows customers to browse and order products, while admins manage inventory and order processing.
-- [Project Repository](https://github.com/MohamedAbdo37/DripMeUp)
+# **🚀 Projects I am most proud of**  
 
-## 📌 **Rakeni-Shokran Parking Management System** 🚘🅿️
-- **Tech Stack:**
-  - *Backend:* Java, Spring Boot & Spring JDBC
-  - *Frontend:* React & TypeScript
-  - *Database:* MySQL
-- **Description:** •	Rakeni-Shokran is a smart parking reservation system simulating IoT functionality to optimize urban parking logistics.
-- [Project Repository](https://github.com/Rakeni-Shokran)
-
-## 📌 **Connect-4s-v2.0** 🤖  
-- **Tech Stack:**
-  - Python 
-  - HTML
-- **Description:** Created an **AI-Powered Connect-4s solver agent** that provides various strategies for making moves in a Connect-4 game. It includes methods for random move selection, Minimax, Alpha-Beta Pruning, and ExpectiMinimax algorithms. The solver interacts with the Board class to evaluate and make moves.
-- [Project Repository](https://github.com/Armaritto/Connect-4s-v2.0)
-
-## 📌 **BerryMail** 📩  
-- **Tech Stack:**
-  - *Backend:* Java & Spring Boot
-  - *Frontend:* VueJS
-- **Description:** Designed and developed a **web-based email client** that allows you to send, receive, and manage emails from any device, anywhere!
-- [Project Repository](https://github.com/AndrewAchraf/BerryMail)
+| Project | Brief description | Most used stack | Repo link |
+|---|---|---|---|
+| **DripMeUp** | E-commerce clothing store platform (course project). | Spring Boot (Java) + React (Vite) + MySQL | [Project Repo](https://github.com/AndrewAchraf/DripMeUp) |
+| **Huffman Compression** | Huffman coding compression/decompression (+ weighted activity selection). | Java (plain `javac`) + (optional) JUnit 5 | [Project Repo](https://github.com/AndrewAchraf/Huffman-Compression) |
+| **Ray-Traced Solar System** | Small Ray Tracer that renders a textured Solar System scene. | C++ | [Project Repo](https://github.com/AndrewAchraf/Solar-System-Ray-Tracer) |
+| **Connect-4s 2.0** | AI-Powered Connect-4s solver agent. | Python | [Project Repo](https://github.com/AndrewAchraf/Connect-4s-v2.0) |
+| **Java Code to Java Byte Code Compiler** | Compiler project (lexer/parser pipeline). | C++17 + CMake | [Project Repo](https://github.com/AndrewAchraf/JaveCode-to-JavaByteCode-Compiler) |
+| **Blockchain Transaction And Block Handler** | Educational UTXO blockchain simulator (tx + block validation). | Java (plain `javac`) | [Project Repo](https://github.com/AndrewAchraf/Simple-Blockchain-Transaction-And-Block-Handler) |
+| **Dockerized PintOS** | Dockerized Pintos environment (OS coursework tooling). | C | [Project Repo](https://github.com/AndrewAchraf/CSEx61-dockerized-pintos) |
+| **Rakeni-Shokran Parking Management System** | Smart Parking Reservation System Simulating IoT Functionality. | Java JDBC + MySQL | [Project Repo](https://github.com/Rakeni-Shokran) |
+| **Tournamate** | Tournament generator & digital pairing system. | Vue.js (Vue CLI) + Spring Boot (Java) + Docker (Maven, OpenJDK 17) | [Project Repo](https://github.com/AndrewAchraf/Tournamate) |
+| **BerryMail** | Email-style web app. | Spring Boot (Java) + Vue.js | [Project Repo](https://github.com/AndrewAchraf/BerryMail) |
+| **Signal Flow Graph** | Web-based app for signal flow graphs. | Java + VueJS | [Project Repo](https://github.com/AndrewAchraf/signal-flow-graph) |
+| **Paint** | Web-based Paint App. | Spring Boot (Java) + Vue.js (Vue CLI) | [Project Repo](https://github.com/AndrewAchraf/Paint) |
+| **Game Of Connect Four** | Connect Four implementation. | C | [Project Repo](https://github.com/AndrewAchraf/Game-Of-Connect-Four) |
 
 ---
 

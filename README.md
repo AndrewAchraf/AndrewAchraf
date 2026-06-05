@@ -34,6 +34,7 @@ I'm a **passionate Computer Engineering undergraduate** with a love for **proble
 | Project | Brief description | Most used stack | Repo link |
 |---|---|---|---|
 | **DripMeUp** | E-commerce clothing store platform (course project). | Spring Boot (Java) + React (Vite) + MySQL | [Project Repo](https://github.com/AndrewAchraf/DripMeUp) |
+| **Weather Stations Monitoring** | Real-time event-driven processing application using Kafka Streams. | Java + Kafka + Kubernetes + Elastisearch | [Project Repo](https://github.com/AndrewAchraf/weather-stations-monitoring) |
 | **Huffman Compression** | Huffman coding compression/decompression (+ weighted activity selection). | Java (plain `javac`) + (optional) JUnit 5 | [Project Repo](https://github.com/AndrewAchraf/Huffman-Compression) |
 | **Ray-Traced Solar System** | Small Ray Tracer that renders a textured Solar System scene. | C++ | [Project Repo](https://github.com/AndrewAchraf/Solar-System-Ray-Tracer) |
 | **Connect-4s 2.0** | AI-Powered Connect-4s solver agent. | Python | [Project Repo](https://github.com/AndrewAchraf/Connect-4s-v2.0) |
